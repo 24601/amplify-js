@@ -42,7 +42,7 @@
   "homepage": "https://aws-amplify.github.io/",
   "dependencies": {
     "@aws-amplify/core": "3.8.22",
-    "axios": "0.21.1"
+    "axios": "0.31.1"
   },
   "jest": {
     "globals": {
